@@ -1,0 +1,5 @@
+# Copia este archivo como "credenciales.properties" (en la raiz del proyecto)
+# y coloca tu cuenta de Gmail y tu Contrasena de aplicacion (16 caracteres).
+# credenciales.properties esta en .gitignore y nunca se sube al repositorio.
+spring.mail.username=tu_correo@gmail.com
+spring.mail.password=xxxxxxxxxxxxxxxx
